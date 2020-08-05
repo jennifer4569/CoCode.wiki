@@ -6,7 +6,7 @@
 1. Afterwards, run the command: `./guest_add_user.sh USERNAME PASSWORD`, where `USERNAME` is the username you wish to register your account with, and `PASSWORD` is the account's password.
 1. After that, type `exit`.
 1. To test if your account has been successfully set up, run the following command: `ssh USERNAME@161.35.48.64` , where `USERNAME` is your new username. Enter your password when prompted. If you see `USERNAME@ubuntu-cocode:~$`, then that means you have successfully made an account.
-NOTE: Because of limited space, there is a maximum number of users. If you're running into issues registering for an account, feel free to open an issue.
+   - NOTE: Because of limited space, there is a maximum number of users. If you're running into issues registering for an account, feel free to open an issue.
 
 ## Adding SSH Key
 To properly use our application, you must have an SSH key set up for your account.
