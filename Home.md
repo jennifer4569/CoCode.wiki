@@ -14,3 +14,18 @@ To properly use our application, you must have an SSH key set up for your accoun
 1. After you have generated your key, run the following command: `ssh-copy-id -i ~/.ssh/id_rsa.pub USERNAME@161.35.48.64`, where `USERNAME` is your username.
 1. Now the SSH key should be set up. Try running `ssh USERNAME@161.35.48.64`. If it doesn't prompt you for a password, then the SSH key was successfully set.
 
+## Pushing a File
+To push a file, take [this code](https://github.com/jennifer4569/CoCode/blob/master/source_control/server_files/git_client_linux_push.cpp), and compile and run it. The usage is `./a.out <username> <password> <file to upload>`
+
+For example:
+```
+$ pwd
+/CoCode/source_control/server_files
+$ g++ git_client_linux_push.cpp -o client_push.exe
+$ ./client_push.exe username password hello_world.txt
+connecting to server.....
+Successfully logged in
+bytes received: 10
+FILE found
+File successfully sent to server.
+```
