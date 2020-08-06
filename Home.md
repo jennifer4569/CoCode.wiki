@@ -19,9 +19,11 @@ To push a file, take [this code](https://github.com/jennifer4569/CoCode/blob/mas
 
 For example:
 ```
-$ pwd
-/CoCode/source_control/server_files
+$ ls
+git_client_linux_push.cpp  hello_world.txt
+
 $ g++ git_client_linux_push.cpp -o client_push.exe
+
 $ ./client_push.exe username password hello_world.txt
 connecting to server.....
 Successfully logged in
